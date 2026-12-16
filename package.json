@@ -4,9 +4,9 @@
   "private": true,
   "description": "Landing page The Sholi – tổ hợp phố thương mại Shop-Living",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js",
     "images": "node scripts/build-images.mjs"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

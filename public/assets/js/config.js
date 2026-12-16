@@ -11,7 +11,7 @@ window.SHOLI_CONFIG = {
   messengerUrl: '', // link Messenger (m.me mở thẳng app trên điện thoại)
 
   // ---- Popup khi khách sắp rời trang (chỉ trên máy tính, tối đa 1 lần/phiên) ----
-  exitIntent: true,
+  exitIntent: false,
 
   // ---- Thông tin bán hàng (CHỈ điền khi đã được xác nhận) ----
   priceFrom: 'Từ 12,3 tỷ',               // để "" nếu không muốn hiển thị giá trên hero

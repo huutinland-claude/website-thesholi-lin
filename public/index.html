@@ -75,7 +75,7 @@
 </script>
 </head>
 <body class="has-hero">
-<a class="skip-link" href="#dang-ky">Bỏ qua, đến form đăng ký</a>
+<a class="skip-link" href="#dang-ky">Bỏ qua, đến phần liên hệ</a>
 
 <!-- Bộ biểu tượng dùng chung -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -115,7 +115,7 @@
     </nav>
     <div class="header-actions">
       <a class="header-phone" href="tel:+84909126821" data-hotline data-track="phone" data-location="header"><svg><use href="#i-phone"/></svg><span data-hotline-text>0909 126 821</span></a>
-      <a class="btn btn--primary" href="#dang-ky" data-open-form data-cta="header_register">Nhận thông tin</a>
+      <a class="btn btn--primary" href="#dang-ky" data-cta="header_register">Liên hệ tư vấn</a>
     </div>
   </div>
 </header>
@@ -432,7 +432,7 @@
 
     <div class="plan-cta reveal">
       <p>Nhận trọn bộ mặt bằng chi tiết và thông tin từng căn.</p>
-      <a class="btn btn--primary" href="#dang-ky" data-open-form data-interest="Quan tâm mặt bằng" data-cta="plans_register">Nhận mặt bằng chi tiết</a>
+      <a class="btn btn--primary" href="#dang-ky" data-cta="plans_register">Nhận mặt bằng chi tiết</a>
     </div>
   </div>
 </section>
@@ -476,12 +476,12 @@
       <div class="value reveal" style="--d:.25s"><svg><use href="#i-hourglass"/></svg><div><h3>Phiên bản giới hạn</h3><p>Chỉ 90 nhà phố thương mại với 08 mẫu nhà khác nhau.</p></div></div>
     </div>
     <div style="margin-top:40px" class="reveal">
-      <a class="btn btn--primary" href="#dang-ky" data-open-form data-cta="values_register">Đăng ký nhận tư vấn</a>
+      <a class="btn btn--primary" href="#dang-ky" data-cta="values_register">Liên hệ tư vấn</a>
     </div>
   </div>
 </section>
 
-<!-- ================= 08b CHÍNH SÁCH (chi tiết chỉ gửi sau khi khách để lại SĐT) ================= -->
+<!-- ================= 08b CHÍNH SÁCH ================= -->
 <section class="section section--sand" id="chinh-sach" data-view="policy">
   <div class="container">
     <div class="section-head section-head--split">
@@ -496,24 +496,24 @@
         <span class="policy__tag">Phương án 1</span>
         <h3>Nhận nhà sớm</h3>
         <p>Chỉ cần thanh toán một phần giá trị đã có thể nhận nhà để hoàn thiện, kinh doanh hoặc ở.</p>
-        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Tỷ lệ thanh toán: gửi sau khi đăng ký</p>
+        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Tỷ lệ thanh toán: liên hệ chuyên viên</p>
       </article>
       <article class="policy reveal" style="--d:.08s">
         <span class="policy__tag">Phương án 2</span>
         <h3>Thanh toán nhanh – chiết khấu cao</h3>
         <p>Ưu đãi chiết khấu cho khách thanh toán sớm, nhận nhà và sang tên trong thời gian ngắn.</p>
-        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Mức chiết khấu: gửi sau khi đăng ký</p>
+        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Mức chiết khấu: liên hệ chuyên viên</p>
       </article>
       <article class="policy reveal" style="--d:.16s">
         <span class="policy__tag">Ngân hàng</span>
         <h3>Vay mua cùng VietinBank</h3>
         <p>Tư vấn phương án vay phù hợp dòng tiền; khách hàng cũng có thể vay tại ngân hàng khác.</p>
-        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Tỷ lệ vay &amp; thời hạn: gửi sau khi đăng ký</p>
+        <p class="policy__lock"><svg><use href="#i-doc"/></svg>Tỷ lệ vay &amp; thời hạn: liên hệ chuyên viên</p>
       </article>
     </div>
     <div class="plan-cta reveal">
       <p>Nhận chính sách thanh toán và bảng giá mới nhất qua Zalo.</p>
-      <a class="btn btn--primary" href="#dang-ky" data-open-form data-interest="Quan tâm chính sách bán hàng" data-cta="policy_register">Nhận chính sách chi tiết</a>
+      <a class="btn btn--primary" href="#dang-ky" data-cta="policy_register">Nhận chính sách chi tiết</a>
     </div>
   </div>
 </section>
@@ -543,8 +543,8 @@
   </div>
 </section>
 
-<!-- ================= 09 LEAD FORM ================= -->
-<section class="section" id="dang-ky" data-view="lead_form">
+<!-- ================= 09 LIÊN HỆ ================= -->
+<section class="section" id="dang-ky" data-view="contact">
   <div class="container">
     <div class="lead-wrap reveal">
       <div class="lead-wrap__media">
@@ -561,52 +561,14 @@
         </div>
       </div>
       <div class="lead-wrap__form">
-        <p class="eyebrow">Đăng ký tư vấn</p>
-        <h2 class="h-display" style="font-size:clamp(24px,3vw,34px)">Đăng ký nhận thông tin chi tiết the Sholi</h2>
-        <p class="muted" style="margin:12px 0 22px">Khám phá không gian phố thương mại Shop-Living và tìm hiểu các cơ hội sở hữu tại the Sholi.</p>
-
-        <form class="form" id="lead-form" action="/api/lead" method="post" novalidate data-lead-form data-location="section">
-          <div class="field">
-            <label for="f-name">Họ và tên</label>
-            <input class="input" id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Nguyễn Văn A">
-            <span class="field-error" aria-live="polite"></span>
-          </div>
-          <div class="field">
-            <label for="f-phone">Số điện thoại</label>
-            <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="09xx xxx xxx">
-            <span class="field-error" aria-live="polite"></span>
-          </div>
-          <div class="field">
-            <label for="f-email">Email <span class="opt">(không bắt buộc)</span></label>
-            <input class="input" id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="email@vidu.com">
-            <span class="field-error" aria-live="polite"></span>
-          </div>
-          <fieldset class="field">
-            <legend>Nhu cầu quan tâm</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm đầu tư" required><span>Đầu tư</span></label>
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm kinh doanh"><span>Kinh doanh</span></label>
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm sở hữu nhà phố thương mại"><span>Sở hữu nhà phố thương mại</span></label>
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm bảng giá"><span>Bảng giá</span></label>
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm mặt bằng"><span>Mặt bằng</span></label>
-              <label class="chip"><input type="radio" name="interest" value="Quan tâm chính sách bán hàng"><span>Chính sách bán hàng</span></label>
-            </div>
-            <span class="field-error" aria-live="polite"></span>
-          </fieldset>
-          <!-- Chống spam: trường ẩn, người dùng thật không thấy -->
-          <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-          <label class="check" data-consent-row>
-            <input type="checkbox" name="consent" value="yes" required>
-            <span>Tôi đồng ý để the Sholi xử lý thông tin cá nhân trên nhằm liên hệ tư vấn, theo <a href="/chinh-sach-bao-mat" target="_blank">Chính sách bảo mật</a>.</span>
-          </label>
-          <label class="check">
-            <input type="checkbox" name="marketing" value="yes">
-            <span>Tôi đồng ý nhận thông tin cập nhật về dự án qua điện thoại, SMS hoặc Zalo (không bắt buộc).</span>
-          </label>
-          <div class="form-status" role="status" aria-live="polite"></div>
-          <button class="btn btn--primary btn--block" type="submit">Đăng ký nhận tư vấn</button>
-          <div class="form-alt">Hoặc liên hệ trực tiếp: <a href="tel:+84909126821" data-hotline data-track="phone" data-location="form"><span data-hotline-text>0909 126 821</span></a> · <a href="https://zalo.me/0909126821" data-zalo data-track="zalo" data-location="form" target="_blank" rel="noopener">Chat Zalo</a></div>
-        </form>
+        <p class="eyebrow">Liên hệ tư vấn</p>
+        <h2 class="h-display" style="font-size:clamp(24px,3vw,34px)">Liên hệ nhận thông tin chi tiết the Sholi</h2>
+        <p class="muted" style="margin:12px 0 22px">Gọi hoặc nhắn Zalo cho chuyên viên để nhận mặt bằng, bảng giá và chính sách hiện hành.</p>
+        <div class="contact-actions" style="display:grid;gap:12px">
+          <a class="btn btn--primary btn--block" href="tel:+84909126821" data-hotline data-track="phone" data-location="contact"><svg><use href="#i-phone"/></svg>Gọi <span data-hotline-text>0909 126 821</span></a>
+          <a class="btn btn--ghost btn--block" href="https://zalo.me/0909126821" data-zalo data-track="zalo" data-location="contact" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+          <a class="btn btn--ghost btn--block" href="mailto:lin.nhaviet@gmail.com" data-track="email" data-location="contact">Email: lin.nhaviet@gmail.com</a>
+        </div>
       </div>
     </div>
   </div>
@@ -665,24 +627,13 @@
 <div class="mbar" id="mbar">
   <a href="tel:+84909126821" data-hotline data-track="phone" data-location="sticky_bar"><svg><use href="#i-phone"/></svg>Gọi</a>
   <a href="https://zalo.me/0909126821" data-zalo data-track="zalo" data-location="sticky_bar" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Zalo</a>
-  <button class="mbar__main" type="button" data-open-form data-cta="sticky_register">Nhận thông tin</button>
+  <a class="mbar__main" href="#dang-ky" data-cta="sticky_contact">Liên hệ</a>
 </div>
 <!-- Nút nổi trên desktop -->
 <div class="float-ctas">
   <a class="messenger" hidden href="#" data-messenger data-track="messenger" data-location="float" target="_blank" rel="noopener" aria-label="Nhắn Messenger"><svg><use href="#i-chat"/></svg></a>
   <a class="zalo" href="https://zalo.me/0909126821" data-zalo data-track="zalo" data-location="float" target="_blank" rel="noopener" aria-label="Chat Zalo">Zalo</a>
   <a class="call" href="tel:+84909126821" data-hotline data-track="phone" data-location="float" aria-label="Gọi hotline"><svg><use href="#i-phone"/></svg></a>
-</div>
-
-<!-- Popup form -->
-<div class="modal" id="form-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
-  <div class="modal__backdrop" data-close></div>
-  <div class="modal__panel">
-    <button class="modal__close" type="button" data-close aria-label="Đóng"><svg><use href="#i-close"/></svg></button>
-    <h2 id="modal-title">Nhận thông tin the Sholi</h2>
-    <p class="muted" style="font-size:14px;margin-bottom:18px">Để lại thông tin, chuyên viên tư vấn sẽ liên hệ gửi mặt bằng, bảng giá và chính sách hiện hành.</p>
-    <div id="modal-form-slot"></div>
-  </div>
 </div>
 
 <!-- Lightbox phóng to hình -->

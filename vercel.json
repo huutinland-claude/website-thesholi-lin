@@ -2,11 +2,6 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "outputDirectory": "public",
-  "functions": {
-    "api/lead.js": {
-      "maxDuration": 30
-    }
-  },
   "headers": [
     {
       "source": "/assets/img/(.*)",

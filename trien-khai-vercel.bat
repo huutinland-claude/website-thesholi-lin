@@ -3,9 +3,7 @@ chcp 65001 >nul
 cd /d "%~dp0"
 set LOG=%~dp0trien-khai-log.txt
 echo ==== %date% %time% ==== > "%LOG%"
-echo [1/2] Chep anh, font, script tu web-thesholi (chi chep file con thieu, khong ghi de file da sua)...
-robocopy "%~dp0..\web-thesholi" "%~dp0." /E /XC /XN /XO /XD .vercel data node_modules /XF .env .env.local trien-khai-log.txt trien-khai-vercel.bat >> "%LOG%"
-echo [2/2] Trien khai len Vercel (project moi: web-thesholi-lin)...
+echo Trien khai len Vercel (project moi: web-thesholi-lin)...
 set "VC="
 for %%P in ("%APPDATA%\npm\vercel.cmd" "%ProgramFiles%\nodejs\vercel.cmd" "%LOCALAPPDATA%\pnpm\vercel.cmd") do if exist %%P if not defined VC set "VC=%%~P"
 set "NPX="
