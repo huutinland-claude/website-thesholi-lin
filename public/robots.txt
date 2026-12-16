@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cam-on
+Disallow: /api/
+
+Sitemap: https://thesholi.vn/sitemap.xml

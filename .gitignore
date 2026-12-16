@@ -1,0 +1,6 @@
+.vercel
+.env*
+!.env.example
+trien-khai-log.txt
+node_modules/
+data/
